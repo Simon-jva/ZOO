@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Zoo Interface</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Welcome to the Interactive Reveal What’s that Animal UI</h1>
+
+<h2>Click on the buttons below to reveal the animal images</h2>
+
+<div class="zoo-area">
+
+    <div class="animal-box">
+        <img id="cat" class="animal hidden" src="images/tabby-cat.jpg">
+        <button id="hideCat" class="hide-btn hidden">Hide Result</button>
+    </div>
+
+    <div class="animal-box">
+        <img id="dog" class="animal hidden" src="images/dog.jpg">
+        <button id="hideDog" class="hide-btn hidden">Hide Result</button>
+    </div>
+
+    <div class="animal-box">
+        <img id="cow" class="animal hidden" src="images/cow.jpg">
+        <button id="hideCow" class="hide-btn hidden">Hide Result</button>
+    </div>
+
+</div>
+
+<div class="button-area">
+    <button id="catBtn">Reveal a CAT</button>
+    <button id="dogBtn">Reveal a DOG</button>
+    <button id="cowBtn">Reveal a COW</button>
+</div>
+
+
+
+<h3 id="counter">Animals on Screen: 0</h3>
+
+<button id="resetBtn">Reset Zoo</button>
+
+<script src="script.js"></script>
+</body>
+</html>
